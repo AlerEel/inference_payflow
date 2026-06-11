@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+openai
+numpy
+sentence-transformers
+scikit-learn
+joblib
+psycopg2-binary
+python-dotenv
+aiogram
+httpx
+aiohttp

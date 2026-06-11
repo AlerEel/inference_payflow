@@ -1,0 +1,2 @@
+saved_finetuned_models/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+saved_finetuned_models/**/classifier.joblib filter=lfs diff=lfs merge=lfs -text

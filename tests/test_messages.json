@@ -1,0 +1,62 @@
+[
+  {
+    "id": "support_api_error",
+    "query": "Не работает API PayCore, при синхронизации возвращается ERROR_503 уже третий день.",
+    "expected_department": "support",
+    "description": "Инцидент API / техподдержка"
+  },
+  {
+    "id": "support_outage",
+    "query": "Полный простой портала PayFlow с 09:00, клиенты не могут войти в личный кабинет.",
+    "expected_department": "support",
+    "description": "Системный сбой"
+  },
+  {
+    "id": "sales_demo",
+    "query": "Хотим запросить демонстрацию платформы для отдела продаж нашей компании.",
+    "expected_department": "sales",
+    "description": "Запрос демо"
+  },
+  {
+    "id": "sales_pricing",
+    "query": "Подскажите тарифы для партнёров и условия подключения корпоративного пакета.",
+    "expected_department": "sales",
+    "description": "Вопрос по ценам"
+  },
+  {
+    "id": "client_access",
+    "query": "Просьба восстановить доступ к личному кабинету, пароль не приходит на почту.",
+    "expected_department": "client",
+    "description": "Восстановление доступа"
+  },
+  {
+    "id": "client_complaint",
+    "query": "Хочу оставить жалобу на качество обслуживания менеджера и скорость ответов.",
+    "expected_department": "client",
+    "description": "Жалоба клиента"
+  },
+  {
+    "id": "analytics_report",
+    "query": "Нужно сформировать отчёт по конверсии платежей за последний квартал в BI-дашборде.",
+    "expected_department": "analytics",
+    "description": "Генерация отчёта"
+  },
+  {
+    "id": "analytics_metrics",
+    "query": "Расхождение метрик в дашборде и выгрузке CSV, цифры не сходятся по транзакциям.",
+    "expected_department": "analytics",
+    "description": "Расхождение метрик"
+  },
+  {
+    "id": "debt_invoice",
+    "query": "Не согласны с суммой в счёте-фактуре за март, просим пересмотреть начисления.",
+    "expected_department": "debt",
+    "description": "Спор по счёту"
+  },
+  {
+    "id": "debt_payment",
+    "query": "Платёж завис в статусе processing уже 48 часов, просьба проверить задолженность.",
+    "expected_department": "debt",
+    "description": "Проблема с оплатой"
+  }
+]
